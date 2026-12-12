@@ -1,10 +1,10 @@
 # ============================================================================
-# Copyright © 2026 Valrik Thakur (@valriks)
+# Copyright © 2026 ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🇹𝐆➳ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠𝄄⃟🇧𝗔𝗗𝗠𝗔𝗦𝗛 (@TG_xBADMASH)
 #
 # Created & Developed by: Valrik Thakur
-# Brand / Network: VTH NETWORK (@vthchannel)
+# Brand / Network: TG_X_STOREZBOT(@TGXBADMASH)
 #
-# This source code is proprietary content created by Valrik Thakur.
+# This source code is proprietary content created by ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🇹𝐆➳ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠𝄄⃟🇧𝗔𝗗𝗠𝗔𝗦𝗛.
 # Unauthorized removal, modification, replacement, or concealment of the
 # original author/brand credits is strictly prohibited.
 #
@@ -14,8 +14,8 @@
 # Any authorized use or modification must retain this copyright notice
 # and the original author/brand credits.
 #
-# Created by Valrik Thakur | @valriks
-# Powered by VTH NETWORK | @vthchannel
+# Created by Valrik Thakur | @TG_xBADMASH
+# Powered by ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠🇹𝐆➳ ⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠⁠𝄄⃟🇧𝗔𝗗𝗠𝗔𝗦𝗛| @TGXBADMASH
 # ============================================================================
 
 
